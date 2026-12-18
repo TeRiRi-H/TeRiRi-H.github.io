@@ -1,0 +1,6 @@
+# hexo robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://teriri-h.github.io/sitemap.xml
+Sitemap: https://teriri-h.github.io/baidusitemap.xml

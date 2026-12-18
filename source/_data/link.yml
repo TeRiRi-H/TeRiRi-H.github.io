@@ -1,0 +1,34 @@
+# 友人帐数据源：source/social/link/index.md 里的 {% flink %} 标签会读取本文件
+# 想加友链：在下面某个分组的 link_list 里追加一项即可
+- class_name: 灵感与致谢✨
+  class_desc: 驱动本站的核心框架与参考灵感来源
+  link_list:
+    - name: Hexo
+      link: https://hexo.io/zh-cn/
+      avatar: https://picsum.photos/id/1039/200/200
+      descr: 快速、简洁且高效的博客框架
+      siteshot: https://picsum.photos/id/1036/800/450
+    - name: Butterfly
+      link: https://butterfly.js.org/
+      avatar: https://picsum.photos/id/1036/200/200
+      descr: 优雅美观的 Hexo 主题上游项目
+      siteshot: https://picsum.photos/id/1039/800/450
+    - name: Fomalhaut
+      link: https://github.com/fomalhaut1998/hexo-theme-fomalhaut
+      avatar: https://picsum.photos/id/1018/200/200
+      descr: 基于 Butterfly 深度二次开发的卡片式博客模板
+      siteshot: https://picsum.photos/id/1041/800/450
+    - name: U7's Blog
+      link: https://u7-u7.github.io/
+      avatar: https://picsum.photos/id/1044/200/200
+      descr: 本站样式与布局参考的博客站
+      siteshot: https://picsum.photos/id/1015/800/450
+
+- class_name: 小伙伴们🍭
+  class_desc: 欢迎在 GitHub 仓库提交 Issue 或 PR 交换友链
+  link_list:
+    - name: TeRiRi-H
+      link: https://github.com/TeRiRi-H
+      avatar: /assets/avatar.png
+      descr: AI Agents · Text2SQL · RAG
+      siteshot: https://picsum.photos/id/1036/800/450
